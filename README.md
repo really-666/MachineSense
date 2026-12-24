@@ -88,3 +88,5 @@ npm run build
 ```
 
 MachineGuard is decision-support software, not a certified safety system. Qualified personnel remain responsible for inspection and maintenance decisions.
+ 
+MachineSense Project 
